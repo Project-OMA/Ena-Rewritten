@@ -559,6 +559,9 @@ public class MapBuilder : MonoBehaviour
         
 
 
+        if (tag == "Goals" && obj.tag != "Final")
+            EnsureGoalTouchColliders(obj);
+
         // Use this code to remove extra colliders in the prefab
         
         // var meshColliders = prefab.GetComponents<MeshCollider>();
@@ -571,6 +574,47 @@ public class MapBuilder : MonoBehaviour
         //     }
         // }
         
+    }
+
+    private static void EnsureGoalTouchColliders(GameObject goal)
+    {
+        if (goal.GetComponentsInChildren<Collider>().Any(c => c.enabled))
+            return;
+
+        bool added = false;
+        foreach (MeshFilter filter in goal.GetComponentsInChildren<MeshFilter>())
+        {
+            if (filter.sharedMesh == null)
+                continue;
+            AddGoalBox(filter.gameObject, filter.sharedMesh.bounds);
+            added = true;
+        }
+        foreach (SkinnedMeshRenderer renderer in goal.GetComponentsInChildren<SkinnedMeshRenderer>())
+        {
+            if (renderer.sharedMesh == null)
+                continue;
+            AddGoalBox(renderer.gameObject, renderer.localBounds);
+            added = true;
+        }
+
+        if (!added)
+        {
+            GameObject marker = GameObject.CreatePrimitive(PrimitiveType.Sphere);
+            marker.name = "GoalTouchPlaceholder";
+            marker.transform.SetParent(goal.transform, false);
+            marker.transform.localPosition = new Vector3(0f, 0.1f, 0f);
+            marker.transform.localScale = Vector3.one * 0.2f;
+            marker.tag = goal.tag;
+            marker.layer = goal.layer;
+            Debug.LogWarning("Objetivo sem modelo: marcador temporario criado para " + goal.name, goal);
+        }
+    }
+
+    private static void AddGoalBox(GameObject target, Bounds bounds)
+    {
+        BoxCollider box = target.AddComponent<BoxCollider>();
+        box.center = bounds.center;
+        box.size = bounds.size;
     }
 
     public void instancePlayer(MapProp prop, PlayerData playerData, GameObject parent = null, string tag = ""){
@@ -839,7 +883,12 @@ public class MapBuilder : MonoBehaviour
             
             Physics.IgnoreLayerCollision(0, 0, false);
 
-            mapData = mapPuller.GetNextMap();
+            if (mapFile == null)
+                mapData = mapPuller.GetNextMap();
+            else if (MapLoader.hasMenu)
+                MapLoader.mapMenu = mapFile.name;
+            else
+                MapLoader.mapNoMenu = mapFile.name;
 
         }
 
@@ -853,6 +902,7 @@ public class MapBuilder : MonoBehaviour
 
 
 
+        MapLoader.HasOneMap = mapFile != null;
         if (mapFile == null)
         {
             Debug.Log("No map file found, using server/local files");
@@ -860,7 +910,6 @@ public class MapBuilder : MonoBehaviour
         }
         else
         {
-            MapLoader.HasOneMap = true;
             mapData = mapFile.text;
 
         }

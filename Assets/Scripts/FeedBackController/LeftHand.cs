@@ -22,22 +22,20 @@ public class LeftHand : MonoBehaviour
     void Start()
     {
 
-        controllerDetector = GameObject.Find("ControllerDetector").GetComponent<ControllerDetector>();
+        controllerDetector = FindObjectOfType<ControllerDetector>();
         objectiveManager = FindObjectOfType<ObjectiveManager>();
         
     }
     
     private void OnCollisionEnter(Collision collision)
     {
-        if (!HandCheck.LeftHand)
+        CheckGoalContact(collision.collider);
+
+        if (handFeedback != null && !HandCheck.LeftHand &&
+            handFeedback.LocateCollidedObjectRoot(collision.gameObject) != null)
         {
             HandCheck.LeftHand = true;
             handFeedback.HandleCollisionEnter(collision, "Left"); 
-        }
-         //para o objectiveManager
-        if (objectiveManager != null)
-        {
-            objectiveManager.CheckGoalTouch(collision.gameObject);
         }
         
 
@@ -45,9 +43,10 @@ public class LeftHand : MonoBehaviour
     
     private void OnCollisionStay(Collision collision)
     {
+        CheckGoalContact(collision.collider);
         ControllerDetector.frameCounterLeft++;
 
-        if (ControllerDetector.frameCounterLeft % 2 == 0 && HandFeedback.innerFeedbackLeft && !leftInside)
+        if (handFeedback != null && controllerDetector != null && ControllerDetector.frameCounterLeft % 2 == 0 && HandFeedback.innerFeedbackLeft && !leftInside)
         {
             HandFeedback.outLeft = false;
             handFeedback.DetectControllerLeft();
@@ -56,8 +55,31 @@ public class LeftHand : MonoBehaviour
         }
     }
 
+    private void OnTriggerEnter(Collider other)
+    {
+        CheckGoalContact(other);
+    }
+
+    private void OnTriggerStay(Collider other)
+    {
+        CheckGoalContact(other);
+    }
+
+    private void CheckGoalContact(Collider other)
+    {
+        if (other == null || other.CompareTag("Final"))
+            return;
+        if (objectiveManager == null)
+            objectiveManager = FindObjectOfType<ObjectiveManager>();
+        if (objectiveManager != null)
+            objectiveManager.CheckGoalTouch(other.gameObject);
+    }
+
     private void OnCollisionExit(Collision collision)
     {
+        if (handFeedback == null)
+            return;
+
         HandFeedback.outLeft = true;
         handFeedback.DetectControllerLeft();
         ControllerDetector.canAlternateLeft = false;

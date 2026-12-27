@@ -15,18 +15,33 @@ public class VoiceManager : MonoBehaviour
 
     private bool speak=false;
 
+    public bool IntroFinished { get; private set; }
+
 
 
     // Start is called before the first frame update
     void Start()
     {
 
-        if (MapLoader.hasMenu)
+        if (gameObject.scene.name == "MainScene" && MapLoader.HasOneMap)
+        {
+            if (audioSource != null)
+                audioSource.Stop();
+            IntroFinished = true;
+            enabled = false;
+            return;
+        }
+
+        if (gameObject.scene.name == "MainMenu")
         {
 
             VoiceLines = Resources.LoadAll("VoiceLines/MenuLines", typeof(AudioClip));
 
 
+        }
+        else if (MapLoader.hasMenu)
+        {
+            VoiceLines = Array.Empty<AudioClip>();
         }
         else if (MapLoader.basicTest)
         {
@@ -81,6 +96,12 @@ public class VoiceManager : MonoBehaviour
     void Update()
     {
 
+        if (audioSource == null)
+        {
+            IntroFinished = true;
+            return;
+        }
+
 
         if(!audioSource.isPlaying && MapLoader.lineCount < VoiceLines.Length){
 
@@ -113,8 +134,8 @@ public class VoiceManager : MonoBehaviour
         }
 
 
-        
-        
+        IntroFinished = MapLoader.lineCount >= VoiceLines.Length &&
+            (speak || MapLoader.isInMenu) && !audioSource.isPlaying;
     }
 
     #region utils

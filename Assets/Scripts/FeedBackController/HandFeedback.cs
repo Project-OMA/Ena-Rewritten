@@ -133,19 +133,10 @@ public class HandFeedback : MonoBehaviour
     public GameObject LocateCollidedObjectRoot(GameObject collidedObject)
     {
 
-        var feedbackSettings = collidedObject.GetComponent<ObjectFeedbackSettings>();
-        GameObject currentObject = collidedObject;
-
-        while (feedbackSettings == null)
-        {
-            Debug.Log(collidedObject.name);
-            // Get parent of the object we're looking at
-            currentObject = currentObject.transform.parent.gameObject;
-            Debug.Log("error object" + currentObject.name);
-            feedbackSettings = currentObject.GetComponent<ObjectFeedbackSettings>();
-        }
-
-        return currentObject;
+        ObjectFeedbackSettings feedback = collidedObject != null
+            ? collidedObject.GetComponentInParent<ObjectFeedbackSettings>()
+            : null;
+        return feedback != null ? feedback.gameObject : null;
     }
 
 
@@ -164,6 +155,8 @@ public class HandFeedback : MonoBehaviour
         // we have to "move up" the object tree until we find the root object of the prop (which 
         // contains the FeedbackSettings component)
         GameObject collidedObject = LocateCollidedObjectRoot(collision.gameObject);
+        if (collidedObject == null)
+            return;
         string tag = collision.gameObject.tag;
 
         string collidedObjectTag = GetObjectName(collidedObject);
@@ -311,6 +304,8 @@ public class HandFeedback : MonoBehaviour
 
 
         GameObject collidedObject = LocateCollidedObjectRoot(collision.gameObject);
+        if (collidedObject == null)
+            return;
 
 
         string collidedObjectTag = GetObjectName(collidedObject);
@@ -512,6 +507,9 @@ public class HandFeedback : MonoBehaviour
     private void PlaySoundFeedback(AudioClip sound, CollisionEvent collision)
     {
 
+
+        if (sound == null)
+            return;
 
         string inputString = collision.CollidedObject;
 

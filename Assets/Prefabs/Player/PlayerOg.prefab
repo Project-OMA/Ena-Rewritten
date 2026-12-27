@@ -1157,7 +1157,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0.6, y: 0.63}
+  m_AnchoredPosition: {x: 0.6, y: 0.445}
   m_SizeDelta: {x: 98, y: 541}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!223 &7587944726149186296
@@ -2573,6 +2573,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   handFeedback: {fileID: 8627677152417231897}
   controllerDetector: {fileID: 0}
+  startWithCane: 1
 --- !u!1 &4282440168370552475 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7786912384716273495, guid: 0329f04dbf5b30441ac4a444193ac58a, type: 3}

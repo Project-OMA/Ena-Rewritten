@@ -212,7 +212,8 @@ public class MenuTrans : MonoBehaviour
         
 
 
-        if((transButton.action.WasPressedThisFrame() || Input.GetKeyDown(KeyCode.M)) && !hasMenu  && MapLoader.playerInMain){
+        if(!MapLoader.HasOneMap && !hasMenu && MapLoader.playerInMain &&
+            (transButton.action.WasPressedThisFrame() || Input.GetKeyDown(KeyCode.M))){
 
             MapLoader.mapselected +=1;
             

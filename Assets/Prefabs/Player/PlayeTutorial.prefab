@@ -2191,6 +2191,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   handFeedback: {fileID: 7098076746192848465}
   controllerDetector: {fileID: 0}
+  startWithCane: 0
 --- !u!1 &4282440168370552475 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7786912384716273495, guid: 0329f04dbf5b30441ac4a444193ac58a, type: 3}

@@ -41,8 +41,9 @@ MonoBehaviour:
       offsetX: 0.5
       offsetY: -0.5
     sound1: {fileID: 0}
-    sound2: {fileID: 0}
-    sound3: {fileID: 8300000, guid: 41cff52acfb749a40be51bee93b9b77b, type: 3}
+    sound2: {fileID: 8300000, guid: d4d9248e7f3405d46a2a3820b6c6d94b, type: 3}
+    sound3: {fileID: 8300000, guid: 531b31b48bd247d45a31fe35164f5ae3, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: 26d1ed111a798aa488bc68b242644bd9, type: 3}
     feedbackTypes: 
     hapticForce: 0
     hapticValues: []
@@ -75,7 +76,8 @@ MonoBehaviour:
       offsetY: -0.5
     sound1: {fileID: 0}
     sound2: {fileID: 0}
-    sound3: {fileID: 0}
+    sound3: {fileID: 8300000, guid: 0ff8ae0f2f1867e4d9eb1ea19018971d, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: af0c839c1cebed54391d3834b26eae68, type: 3}
     feedbackTypes: 
     hapticForce: 0
     hapticValues: []
@@ -107,8 +109,9 @@ MonoBehaviour:
       offsetX: 0.5
       offsetY: -0.5
     sound1: {fileID: 0}
-    sound2: {fileID: 0}
-    sound3: {fileID: 8300000, guid: e13388b3395f32645af7400e3fb1bdeb, type: 3}
+    sound2: {fileID: 8300000, guid: 75bd2f8e54419dc41b7a8111341eff2a, type: 3}
+    sound3: {fileID: 8300000, guid: 9eb67d8f5ca069643b99a4b921aaf077, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: f5eaa4324c3c5e64aaab1fc57e810b90, type: 3}
     feedbackTypes: 
     hapticForce: 0
     hapticValues: []
@@ -140,8 +143,9 @@ MonoBehaviour:
       offsetX: 0.5
       offsetY: -0.5
     sound1: {fileID: 0}
-    sound2: {fileID: 0}
-    sound3: {fileID: 8300000, guid: 25786ab9dc778fa429d0405a023b9246, type: 3}
+    sound2: {fileID: 8300000, guid: b0da3c94a7ae5d64db827adddfe95d53, type: 3}
+    sound3: {fileID: 8300000, guid: 74cde43deef483745b4d9c1927cf9ec5, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: 7f63dc2a465f5b543a5a820fb8ca71a1, type: 3}
     feedbackTypes: 
     hapticForce: 0
     hapticValues: []
@@ -173,8 +177,9 @@ MonoBehaviour:
       offsetX: 0.5
       offsetY: -0.5
     sound1: {fileID: 0}
-    sound2: {fileID: 0}
-    sound3: {fileID: 0}
+    sound2: {fileID: 8300000, guid: b279d8ff13ec548479b60c392842d4c3, type: 3}
+    sound3: {fileID: 8300000, guid: bec219a3cd9c4434a92728820afa9630, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: e06b901ecba6c9148a2b8cae7078ff2f, type: 3}
     feedbackTypes: 
     hapticForce: 0
     hapticValues: []
@@ -189,12 +194,13 @@ MonoBehaviour:
       offsetY: -0.5
     sound1: {fileID: 0}
     sound2: {fileID: 0}
-    sound3: {fileID: 0}
+    sound3: {fileID: 8300000, guid: d70c027f0a94f07459072036a6a5ce08, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: e06b901ecba6c9148a2b8cae7078ff2f, type: 3}
     feedbackTypes: 
     hapticForce: 0
     hapticValues: []
   - name: Liquidificador
-    prefab: {fileID: 614322503775666597, guid: 1f028d41ddb049cec800631451d8fa95, type: 3}
+    prefab: {fileID: 2848757656852480516, guid: eb267f318ed76df47815ac5f22baf021, type: 3}
     variations:
     - id: 3.2
       rotationx: 0
@@ -203,8 +209,9 @@ MonoBehaviour:
       offsetX: 0.5
       offsetY: -0.5
     sound1: {fileID: 0}
-    sound2: {fileID: 0}
-    sound3: {fileID: 0}
+    sound2: {fileID: 8300000, guid: ff5103f194ed93f48a04f11e55f96031, type: 3}
+    sound3: {fileID: 8300000, guid: 800d175a89d8a2045a7251f5181d506b, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: 0a8a22f1583fa6b4f8b6f83802726ef8, type: 3}
     feedbackTypes: 
     hapticForce: 0
     hapticValues: []
@@ -218,8 +225,9 @@ MonoBehaviour:
       offsetX: 0.5
       offsetY: -0.5
     sound1: {fileID: 0}
-    sound2: {fileID: 0}
-    sound3: {fileID: 8300000, guid: 8851e4c966125714f8e527e2180d9dd1, type: 3}
+    sound2: {fileID: 8300000, guid: 7936af597e44b1e468b0dfaf5ac4a60a, type: 3}
+    sound3: {fileID: 8300000, guid: d60080598aa5aa440b92540b7da7498b, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: cf40d0ed5991d5847a6e885b2aaf7233, type: 3}
     feedbackTypes: 
     hapticForce: 0
     hapticValues: []
@@ -234,7 +242,8 @@ MonoBehaviour:
       offsetY: -0.5
     sound1: {fileID: 8300000, guid: 947b5f4ff3fdf2b4fa0313be4104473c, type: 3}
     sound2: {fileID: 8300000, guid: 947b5f4ff3fdf2b4fa0313be4104473c, type: 3}
-    sound3: {fileID: 8300000, guid: 2c4681a2cc4e90340afa2578549407d1, type: 3}
+    sound3: {fileID: 8300000, guid: 2a6d063a52b5a4a46aa707ce8d08da9e, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: 60b5a31f18cada0459ff4fc4f8f8b787, type: 3}
     feedbackTypes: 01000000020000000300000004000000
     hapticForce: 0.25
     hapticValues:
@@ -251,8 +260,9 @@ MonoBehaviour:
       offsetX: 0.5
       offsetY: -0.5
     sound1: {fileID: 0}
-    sound2: {fileID: 0}
-    sound3: {fileID: 8300000, guid: 820243059bbb56047b5aed2fac7e6378, type: 3}
+    sound2: {fileID: 8300000, guid: bea89df593840784ea80579589ef132f, type: 3}
+    sound3: {fileID: 8300000, guid: 6188e9cba39040746bb7e15a4545a3a9, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: 61f2e702d24949345b15ae6cbb223172, type: 3}
     feedbackTypes: 
     hapticForce: 0
     hapticValues: []
@@ -266,8 +276,9 @@ MonoBehaviour:
       offsetX: 0.5
       offsetY: -0.5
     sound1: {fileID: 0}
-    sound2: {fileID: 0}
-    sound3: {fileID: 8300000, guid: ef62425a098bd4f4ab9ef6e683cdd359, type: 3}
+    sound2: {fileID: 8300000, guid: 149d3e80d9bd6884bbde542bb08c876e, type: 3}
+    sound3: {fileID: 8300000, guid: 483b4dbc5345db74ebff8dae5e03b162, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: 36c15c8711f609049a2bb83a53358879, type: 3}
     feedbackTypes: 
     hapticForce: 0
     hapticValues: []
@@ -282,7 +293,8 @@ MonoBehaviour:
       offsetY: -0.5
     sound1: {fileID: 8300000, guid: 5577d1767af4f504495f725e914c5f7c, type: 3}
     sound2: {fileID: 8300000, guid: 5577d1767af4f504495f725e914c5f7c, type: 3}
-    sound3: {fileID: 8300000, guid: a0d7584474821c344bdac18233b9babb, type: 3}
+    sound3: {fileID: 8300000, guid: 4b5209bfdbfd9cd4d90a57271fca708a, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: a9287f56ea4ca2b4abafbf86ad29e7f4, type: 3}
     feedbackTypes: 010000000200000003000000
     hapticForce: 0
     hapticValues: []
@@ -296,8 +308,9 @@ MonoBehaviour:
       offsetX: 0.5
       offsetY: -0.5
     sound1: {fileID: 0}
-    sound2: {fileID: 0}
-    sound3: {fileID: 8300000, guid: c549f54503fe7b5488f29ee1c489f52a, type: 3}
+    sound2: {fileID: 8300000, guid: 3f916b89c5a190345af091f55d3bc0b6, type: 3}
+    sound3: {fileID: 8300000, guid: 06517d8a70b5a5d41af5e29d2bd5604d, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: b5c24899498e05f42b065fd068a72dfc, type: 3}
     feedbackTypes: 
     hapticForce: 0
     hapticValues: []
@@ -312,7 +325,8 @@ MonoBehaviour:
       offsetY: -0.5
     sound1: {fileID: 0}
     sound2: {fileID: 0}
-    sound3: {fileID: 8300000, guid: 3cee383eec50ce04991e72261163f57b, type: 3}
+    sound3: {fileID: 8300000, guid: c20558c0facb8194ba3860d4caced39c, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: 4695cf22aa3aabb49824f5095eea01d9, type: 3}
     feedbackTypes: 
     hapticForce: 0
     hapticValues: []
@@ -327,7 +341,8 @@ MonoBehaviour:
       offsetY: -0.5
     sound1: {fileID: 0}
     sound2: {fileID: 0}
-    sound3: {fileID: 0}
+    sound3: {fileID: 8300000, guid: aa0684f296abaef45b84ec5894fc2cdd, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: fb3e5f1671c14444e86e2f52cdd49014, type: 3}
     feedbackTypes: 
     hapticForce: 0
     hapticValues: []
@@ -342,7 +357,8 @@ MonoBehaviour:
       offsetY: 0
     sound1: {fileID: 0}
     sound2: {fileID: 0}
-    sound3: {fileID: 0}
+    sound3: {fileID: 8300000, guid: a4e12f35b342c3142aa4e406aa051219, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: 7dfdc910242ed2340b718b535059155f, type: 3}
     feedbackTypes: 
     hapticForce: 0.25
     hapticValues:
@@ -359,7 +375,8 @@ MonoBehaviour:
       offsetY: 0
     sound1: {fileID: 0}
     sound2: {fileID: 0}
-    sound3: {fileID: 0}
+    sound3: {fileID: 8300000, guid: 39b595b943c83c14fb13222a44dbb125, type: 3}
+    objectiveAudio: {fileID: 8300000, guid: 49033c4a229e4f04eb4e0cdf9bc4f9cd, type: 3}
     feedbackTypes: 
     hapticForce: 0.25
     hapticValues:
@@ -376,6 +393,7 @@ MonoBehaviour:
     sound1: {fileID: 0}
     sound2: {fileID: 0}
     sound3: {fileID: 0}
+    objectiveAudio: {fileID: 0}
     feedbackTypes: 
     hapticForce: 0.25
     hapticValues:
@@ -394,6 +412,7 @@ MonoBehaviour:
     sound1: {fileID: 0}
     sound2: {fileID: 0}
     sound3: {fileID: 0}
+    objectiveAudio: {fileID: 0}
     feedbackTypes: 
     hapticForce: 0.25
     hapticValues:
@@ -419,6 +438,7 @@ MonoBehaviour:
     sound1: {fileID: 0}
     sound2: {fileID: 0}
     sound3: {fileID: 0}
+    objectiveAudio: {fileID: 0}
     feedbackTypes: 
     hapticForce: 0.25
     hapticValues:
@@ -436,6 +456,7 @@ MonoBehaviour:
     sound1: {fileID: 0}
     sound2: {fileID: 0}
     sound3: {fileID: 0}
+    objectiveAudio: {fileID: 8300000, guid: a400db34453166f4384eb253d6bc3617, type: 3}
     feedbackTypes: 
     hapticForce: 0.25
     hapticValues: []
@@ -451,6 +472,7 @@ MonoBehaviour:
     sound1: {fileID: 8300000, guid: ad9feaf1cef2b1e4b8b358e5091cad8f, type: 3}
     sound2: {fileID: 8300000, guid: 773bcdf2c6cf49d44a183a1520672360, type: 3}
     sound3: {fileID: 8300000, guid: ad9feaf1cef2b1e4b8b358e5091cad8f, type: 3}
+    objectiveAudio: {fileID: 0}
     feedbackTypes: 01000000020000000300000004000000
     hapticForce: 0.1
     hapticValues:

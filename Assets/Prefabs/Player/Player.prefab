@@ -27,12 +27,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 813299836579626251}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 6368038382758017897}
+  m_Father: {fileID: 2082864661432078148}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!135 &7881354942847668096
 SphereCollider:
@@ -1610,13 +1610,13 @@ PrefabInstance:
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 1533512662533364531, guid: a29087f5bd0c79a43bf93646d51cd6fd, type: 3}
       insertIndex: -1
+      addedObject: {fileID: 2961040560493466123}
+    - targetCorrespondingSourceObject: {fileID: 1533512662533364531, guid: a29087f5bd0c79a43bf93646d51cd6fd, type: 3}
+      insertIndex: -1
       addedObject: {fileID: 5989929836988011908}
     - targetCorrespondingSourceObject: {fileID: 1533512662533364531, guid: a29087f5bd0c79a43bf93646d51cd6fd, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2073881829974195120}
-    - targetCorrespondingSourceObject: {fileID: 5904257392515411742, guid: a29087f5bd0c79a43bf93646d51cd6fd, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2961040560493466123}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 4821809682427395678, guid: a29087f5bd0c79a43bf93646d51cd6fd, type: 3}
       insertIndex: 2
@@ -1681,8 +1681,3 @@ MonoBehaviour:
   WalkSource: {fileID: 0}
   ObjSource: {fileID: 0}
   cam: {fileID: 0}
---- !u!4 &6368038382758017897 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 5904257392515411742, guid: a29087f5bd0c79a43bf93646d51cd6fd, type: 3}
-  m_PrefabInstance: {fileID: 698044728893166711}
-  m_PrefabAsset: {fileID: 0}

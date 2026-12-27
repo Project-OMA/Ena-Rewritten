@@ -12,11 +12,13 @@ public class FlagScript : MonoBehaviour
     AudioSource m_MyAudioSource;
 
     private ChangeScene changeScene;
+    private ObjectiveManager objectiveManager;
 
     void Start()
     {
         //Fetch the AudioSource from the GameObject
         m_MyAudioSource = GetComponent<AudioSource>();
+        objectiveManager = GetComponentInParent<ObjectiveManager>();
         
     }
 
@@ -33,16 +35,32 @@ public class FlagScript : MonoBehaviour
     }
 
 
-    void OnTriggerEnter(Collider playCollider){
+    void OnTriggerEnter(Collider playCollider)
+    {
+        TryFinishMap(playCollider);
+    }
 
-            if(playCollider.gameObject.tag == "Player"){
-                
-                m_MyAudioSource.Play();
-                finished=true;
-                
-                
-            }  
-        }
+    void OnTriggerStay(Collider playCollider)
+    {
+        TryFinishMap(playCollider);
+    }
+
+    private void TryFinishMap(Collider playCollider)
+    {
+        if (finished || !playCollider.CompareTag("Player"))
+            return;
+
+        if (objectiveManager != null && !objectiveManager.CanReachFinalGoal)
+            return;
+
+        if (objectiveManager != null)
+            objectiveManager.CheckGoalTouch(gameObject);
+
+        if (m_MyAudioSource != null)
+            m_MyAudioSource.Play();
+
+        finished = true;
+    }
 
     // Update is called once per frame
     void Update()

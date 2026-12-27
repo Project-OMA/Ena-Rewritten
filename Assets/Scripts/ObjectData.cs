@@ -37,6 +37,7 @@ public class ObjectData : ScriptableObject
         public AudioClip sound1;
         public AudioClip sound2;
         public AudioClip sound3;
+        public AudioClip objectiveAudio;
         public FeedbackTypeEnum[] feedbackTypes;
         public float hapticForce;
 
@@ -81,6 +82,7 @@ public class ObjectData : ScriptableObject
                 sound1 = objectEntry.sound1,
                 sound2 = objectEntry.sound2,
                 sound3 = objectEntry.sound3,
+                objectiveAudio = objectEntry.objectiveAudio,
                 hapticForce = objectEntry.hapticForce,
                 hapticValues = objectEntry.hapticValues
             };

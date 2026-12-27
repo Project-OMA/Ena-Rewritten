@@ -21,6 +21,7 @@ public class InteractionController : MonoBehaviour
     public GameObject Offset;
     public GameObject cam;
     private Collider collider;
+    private headCollider head;
     public Transform upperRayPos;
     public Transform lowerRayPos;
 
@@ -68,7 +69,7 @@ public class InteractionController : MonoBehaviour
 
         Vector3 previousPos = Offset.transform.position;
     
-        if (moveVector != Vector3.zero && !headCollider.headcolliding)
+        if (moveVector != Vector3.zero && (head == null || !head.BlocksStep(moveVector)))
         {
 
             Debug.DrawRay(lowerRayPos.position, moveVector.normalized, Color.red, 2, true);
@@ -131,6 +132,7 @@ public class InteractionController : MonoBehaviour
         // Get capsule collider
         //player = GameObject.Find("Player");
         collider = GetComponent<CapsuleCollider>();
+        head = (player != null ? player : transform).GetComponentInChildren<headCollider>(true);
         feedbackController = GetComponent<FeedbackController>();
 
         
